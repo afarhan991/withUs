@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191923">
+  <title>Adam's space · Somewhere, With You.</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/admin.css">
+</head>
+<body>
+  <main class="admin-page">
+    <header class="admin-header">
+      <div>
+        <div class="eyebrow"><span aria-hidden="true">✦</span> ADAM'S SPACE</div>
+        <h1>Good evening, <em>Adam.</em></h1>
+        <p>Your private control room for Somewhere, With You.</p>
+      </div>
+      <button id="admin-logout" class="logout" type="button">Log out</button>
+    </header>
+    <section class="admin-grid" aria-label="Admin tools">
+      <article class="admin-card admin-card-wide">
+        <span class="card-icon">✎</span>
+        <div><h2>Letters & content</h2><p>Manage the notes that appear in the user's quiet room.</p><span class="status-chip">CMS ready</span></div>
+      </article>
+      <article class="admin-card">
+        <span class="card-icon">♧</span>
+        <h2>Users</h2><p>Authentication is managed securely by Supabase.</p><span class="status-chip">Auth connected</span>
+      </article>
+      <article class="admin-card">
+        <span class="card-icon">↗</span>
+        <h2>Integrations</h2><p>WhatsApp, Spotify, Calendar, and Analytics adapters are configured in code.</p><span class="status-chip">Web only</span>
+      </article>
+    </section>
+    <a class="back-to-room" href="../index.html">Preview user space <span aria-hidden="true">→</span></a>
+  </main>
+  <script src="../js/config.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
