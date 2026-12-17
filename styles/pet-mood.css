@@ -1,0 +1,11 @@
+.pet-avatar[data-mood="fresh"] .pet-face::before {
+  content: '•  •';
+  letter-spacing: 3px;
+  color: #8a416e;
+}
+
+.pet-avatar[data-mood="fresh"] .pet-face::after {
+  content: '◡';
+  margin-top: -2px;
+  color: #8a416e;
+}
