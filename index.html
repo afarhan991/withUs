@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191923">
+  <meta name="description" content="A tiny interactive room for quiet moments together.">
+  <title>Somewhere, With You.</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/pet-mood.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="eyebrow"><span aria-hidden="true">✦</span> A LITTLE WORLD OF OUR OWN</div>
+      <h1>Somewhere, <em>With You.</em></h1>
+      <p>The world gets a little too loud sometimes,<br>so I made us somewhere quiet.</p>
+      <div class="time-pill"><span class="pulse" aria-hidden="true"></span><span id="clock">Loading time…</span></div>
+      <button id="logout" class="logout" type="button" hidden>Leave quietly</button>
+    </header>
+    <!-- Interactive user space -->
+    <section class="room-shell" aria-labelledby="room-title">
+      <h2 id="room-title" class="sr-only">Interactive pixel room</h2>
+      <div class="room">
+        <canvas id="scene" width="320" height="180" aria-label="A cozy pixel-art room with a window, mailbox, radio, and two friends"></canvas>
+        <div class="hotspots" aria-label="Room interactions">
+          <button class="hotspot hotspot-weather" data-act="weather" aria-label="View live weather" title="Live weather"></button>
+          <button class="hotspot hotspot-letters" data-act="letters" aria-label="Open letters" title="Letters"></button>
+          <button class="hotspot hotspot-music" data-act="music" aria-label="Play music" title="Radio"></button>
+          <button class="hotspot hotspot-talk" data-act="talk" aria-label="Talk to characters" title="Talk to us"></button>
+        </div>
+        <div id="bubble" role="status" aria-live="polite"></div>
+      </div>
+      <p class="hint"><span aria-hidden="true">↗</span> Click the window, mailbox, radio, or little people to discover something.</p>
+    </section>
+    <!-- Room actions -->
+    <nav class="actions" aria-label="Room menu">
+      <button data-act="letters"><span>✉</span> Letters</button>
+      <button data-act="date"><span>♡</span> Date plans</button>
+      <button data-act="music" id="music"><span>♫</span> Music</button>
+      <button data-act="listen"><span>◉</span> Listen</button>
+      <button data-act="pet"><span>♡</span> Pet</button>
+      <button data-act="weather"><span>☁</span> Live weather</button>
+      <button data-act="miss"><span>♥</span> I miss you</button>
+    </nav>
+    <footer><span>Made for the quiet moments.</span><span class="footer-dot">·</span><span id="visits"></span></footer>
+  </main>
+  <!-- Shared modal surface for letters, dates, and integrations -->
+  <dialog id="modal" aria-labelledby="mt">
+    <button id="close" aria-label="Close dialog">×</button>
+    <div class="modal-kicker">A NOTE FROM OUR LITTLE ROOM</div>
+    <h2 id="mt"></h2>
+    <div id="content"></div>
+  </dialog>
+  <!-- Runtime dependencies: load in this order -->
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/integrations.js"></script>
+  <script src="js/room.js"></script>
+  <script src="js/pet.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
