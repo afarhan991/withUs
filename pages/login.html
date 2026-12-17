@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191923">
+  <title>Welcome back · Somewhere, With You.</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="eyebrow"><span aria-hidden="true">✦</span> A LITTLE WORLD OF OUR OWN</div>
+      <h1 id="login-title">Welcome <em>back.</em></h1>
+      <p class="login-intro">The quiet room is waiting for you.</p>
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" placeholder="Your username" required minlength="3">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required minlength="6">
+        <button class="login-submit" type="submit">Enter the room <span aria-hidden="true">→</span></button>
+        <p id="login-status" class="login-status" role="alert" aria-live="polite"></p>
+      </form>
+      <button id="forgot-password" class="forgot-password" type="button">Forgot your password?</button>
+      <p class="auth-switch">Don't have an account? <a href="signup.html">Create one here</a></p>
+      <p class="login-note">Your account is securely handled by Adam.</p>
+    </section>
+  </main>
+  <dialog id="forgot-dialog" class="forgot-dialog" aria-labelledby="forgot-title">
+    <button id="close-forgot" class="dialog-close" type="button" aria-label="Close">×</button>
+    <div class="modal-kicker">A LITTLE HELP</div>
+    <h2 id="forgot-title">Need a new key?</h2>
+    <p>Send a message on WhatsApp and we’ll help you get back into the room.</p>
+    <a id="whatsapp-help" class="whatsapp-button" href="#" target="_blank" rel="noopener">Contact via WhatsApp <span aria-hidden="true">↗</span></a>
+  </dialog>
+  <script src="../js/config.js"></script>
+  <script src="../js/auth.js"></script>
+</body>
+</html>
